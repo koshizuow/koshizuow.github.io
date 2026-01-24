@@ -96,3 +96,12 @@ I enjoy solving low-level system challenges and improving platform delivery thro
 ### HangOut — Hackathon Taiwan (2015)
 - Won Best Popularity Award
 - Project: Share your slide, in location!
+
+
+
+## Other Experience
+
+- Independent music artist management and Vtuber production support  
+- Studio recording and audio production  
+- Live PA / sound reinforcement support  
+- Music event planning and production coordination
