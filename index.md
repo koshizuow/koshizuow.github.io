@@ -2,8 +2,10 @@
 
 ## Contact
 
-- **Email**: jasonkao0810@gmail.com
-- **LinkedIn**: https://www.linkedin.com/in/tzuhsienkao/
+- **Email**: [jasonkao0810@gmail.com](mailto:jasonkao0810@gmail.com)
+- **LinkedIn**: [https://www.linkedin.com/in/tzuhsienkao/](https://www.linkedin.com/in/tzuhsienkao/)
+
+
 
 ## About
 
@@ -15,11 +17,15 @@ My first packaging and build experience was on a Ubuntu 9.04 ARM device (Sharp N
 
 I enjoy solving low-level system challenges and improving platform delivery through automation and tooling.
 
+
+
 ## Interests
 
 - Operating systems and low-level system architecture  
 - Linux, boot systems, and toolchain internals  
 - Compiler and systems learning (e.g., low-level C compiler development)  
+
+
 
 ## Education / Academic Background
 
@@ -76,7 +82,7 @@ I enjoy solving low-level system challenges and improving platform delivery thro
 
 ## Projects
 
-### Authorized Chinese Translation — C Compiler Book
+### Authorized Chinese Translation — C Compiler Book (2019)
 - Non-official Chinese translation of Rui Ueyama’s book [《低レイヤを知りたい人のためのCコンパイラ作成入門》](https://www.sigbus.info/compilerbook)
 - Translation authorized by the author
 - [Publicly available online](https://koshizuow.gitbook.io/compilerbook/)
