@@ -78,6 +78,12 @@ I enjoy solving low-level system challenges and improving platform delivery thro
 - Conducted correctness and performance verification  
 - Developed C programs for algorithm offloading and result retrieval  
 
+---
+
+### Software Engineer Intern — ADLINK Technology
+*2016 (Aug ~ Dec)*
+- Investigated RDMA and PCIe networking issues
+
 
 
 ## Projects
