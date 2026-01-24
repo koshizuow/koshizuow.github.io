@@ -45,14 +45,13 @@ I enjoy solving low-level system challenges and improving platform delivery thro
 *2025 ~ Present*
 
 - Partner engineering for silicon enablement on Ubuntu  
-- Image CI and build pipeline support for Ubuntu distributions  
+- CI integration and build pipeline support for Ubuntu distributions
 - Boot asset and U-Boot build issue troubleshooting  
 - Platform integration and delivery workflow improvements  
 
 **Public contribution:**
 - **MediaTek Genio Flash Tool — Snap Packaging**
   - Built and maintained Snap packaging for the flash tool  
-  - Resolved build and dependency issues  
   - Improved tool availability and deployment on Ubuntu  
 
 ---
