@@ -12,13 +12,13 @@ title: "Tzu-Hsien Kao"
 
 ## About
 
-I am a systems engineer with experience across hardware, firmware, and OS-level software.
+My interest in systems engineering grew from an unexpected starting point. In high school I followed a humanities-oriented track and became genuinely drawn to philosophy — cosmology, epistemology, logic, and the philosophy of science. I pursued those questions at NTU, where alongside philosophy of mind and classical Chinese philosophy, I also wandered into databases, programming languages, and courses on cloud computing and algorithms from other departments.
 
-My interest in operating systems started early, even when I was studying in a humanities track in high school.
-During university, I self-learned Linux and began exploring system internals.
-My first packaging and build experience was on a Ubuntu 9.04 ARM device (Sharp NetWalker PC-Z1).
+Somewhere along the way, the questions I found most compelling started looking more like CS than philosophy. I worked through the fundamentals on my own — discrete mathematics, algorithms, data structures, operating systems, computer architecture — and eventually entered NTU's CS graduate program, focusing on system-level performance through RDMA-based distributed memory research.
 
-I enjoy solving low-level system challenges and improving platform delivery through automation and tooling. My interests span OS architecture, boot systems, toolchain internals, and compiler development.
+That path from philosophy to embedded systems engineering is not one I planned. It came from following what was interesting at each step.
+
+Outside of work, I have a genuine interest in hardware development and audio production, with practical involvement in both. My open-source condenser microphone design came from a real production need; the PCB has been fabricated and is actively used in Vtuber productions.
 
 ## Education / Academic Background
 
