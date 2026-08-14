@@ -28,12 +28,13 @@ I enjoy solving low-level system challenges and improving platform delivery thro
 
 ## Education / Academic Background
 
-### **Master’s in Computer Science (NTU)**
+### **Master’s in Computer Science — National Taiwan University**
+*2014 – 2017*
 - Research on remote swap over RDMA networking to integrate RAM
 - Focused on system-level performance and distributed memory
 
-### **Bachelor’s in Philosophy**
-- Developed logical thinking and reasoning skills
+### **Bachelor’s in Philosophy — National Taiwan University**
+*2009 – 2012*
 - Later transitioned to CS during graduate studies
 
 ## Professional Experience
