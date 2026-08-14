@@ -82,6 +82,13 @@ I enjoy solving low-level system challenges and improving platform delivery thro
 
 ## Projects
 
+### Open Condenser Microphone — Open Hardware (2025)
+- Code-driven true condenser microphone: PCB layout, schematic, BOM, and CPL fully generated from Python scripts
+- Dickson charge pump (68 V HV rail), transformer-coupled balanced XLR output, OPA1641 low-noise op-amp stage
+- SPICE simulation suite (ngspice) for HV startup, noise spectrum, and AC frequency response
+- CI pipeline with DRC/ERC checks and schematic↔PCB net consistency verification
+- [GitHub: koshizuow/open-condenser-mic](https://github.com/koshizuow/open-condenser-mic)
+
 ### Authorized Chinese Translation — C Compiler Book (2019)
 - Non-official Chinese translation of Rui Ueyama’s book [《低レイヤを知りたい人のためのCコンパイラ作成入門》](https://www.sigbus.info/compilerbook)
 - Translation authorized by the author
