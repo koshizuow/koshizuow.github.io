@@ -93,9 +93,8 @@ I enjoy solving low-level system challenges and improving platform delivery thro
 - Translation authorized by the author
 - [Publicly available online](https://koshizuow.gitbook.io/compilerbook/)
 
-### HangOut — Hackathon Taiwan (2015)
-- Won Best Popularity Award
-- Project: Share your slide, in location!
+### HangOut — Hackathon Taiwan 2015
+- Won Best Popularity Award; location-based presentation sharing platform (Python/Tornado)
 
 ## Other Experience
 
