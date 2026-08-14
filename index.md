@@ -99,7 +99,5 @@ I enjoy solving low-level system challenges and improving platform delivery thro
 
 ## Other Experience
 
+- Studio recording, live PA/sound reinforcement, and music event production
 - Independent music artist management and Vtuber production support
-- Studio recording and audio production
-- Live PA / sound reinforcement support
-- Music event planning and production coordination
