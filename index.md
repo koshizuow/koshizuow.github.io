@@ -47,6 +47,7 @@ I enjoy solving low-level system challenges and improving platform delivery thro
 - Platform integration and delivery workflow improvements
 - RISC-V platform enablement on Ubuntu, including toolchain integration for vendor-specific instruction set extensions
 - Collaborated with partners to identify, build, and validate Ubuntu packages requiring vendor RISC-V instruction extensions, verified on vendor QEMU environments
+- Ported customer NPU software stack from Yocto to Ubuntu, including proprietary binary integration and functional validation
 
 **Public contribution:**
 - **MediaTek Genio Flash Tool — Snap Packaging**
