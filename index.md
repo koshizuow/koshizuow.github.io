@@ -29,7 +29,6 @@ Outside of work, I have a genuine interest in hardware development and audio pro
 
 ### **Bachelor’s in Philosophy — National Taiwan University**
 *2009 – 2012*
-- Later transitioned to CS during graduate studies
 
 ## Professional Experience
 
