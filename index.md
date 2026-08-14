@@ -59,8 +59,11 @@ I enjoy solving low-level system challenges and improving platform delivery thro
 ### **Software Engineer — Qualcomm (Customer Engineering)**
 *2019 – 2024*
 
-- BSP build integration and enabling peripherals (I2C, SPI, UART, PCIe, etc.)
-- Worked on early bring-up stage and platform integration
+- Customer-facing BSP support for Qualcomm IoT platforms across audio, wearable, automotive, XR, and industrial product lines
+- Build and debug across multiple subsystems with independent build systems, spanning Android, Yocto, and RTOS HLOS variants
+- Contributed to Qualcomm Linux platform bring-up, including containerized Yocto build integration
+- Peripheral enablement (I2C, I2S, SPI, UART, PCIe, etc.) via device tree configuration and driver bring-up across HLOS, boot, and ADSP subsystems, adapting to per-platform SoC constraints
+- Maintained support across isolated release branches and legacy toolchain environments
 - Collaborated with cross-functional teams to validate and deliver SoC/platform functionality
 
 **Public speaking / workshop**
