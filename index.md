@@ -77,8 +77,7 @@ I enjoy solving low-level system challenges and improving platform delivery thro
 
 - Collaborated with FPGA hardware team to accelerate genome alignment
 - Ported and integrated BWA-MEM algorithm to FPGA-based system
-- Conducted correctness and performance verification
-- Developed C programs for algorithm offloading and result retrieval
+- Developed C programs for algorithm offloading and result retrieval; correctness validated in collaboration with biology domain experts
 
 ---
 
