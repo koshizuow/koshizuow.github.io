@@ -18,13 +18,7 @@ My interest in operating systems started early, even when I was studying in a hu
 During university, I self-learned Linux and began exploring system internals.
 My first packaging and build experience was on a Ubuntu 9.04 ARM device (Sharp NetWalker PC-Z1).
 
-I enjoy solving low-level system challenges and improving platform delivery through automation and tooling.
-
-## Interests
-
-- Operating systems and low-level system architecture
-- Linux, boot systems, and toolchain internals
-- Compiler and systems learning (e.g., low-level C compiler development)
+I enjoy solving low-level system challenges and improving platform delivery through automation and tooling. My interests span OS architecture, boot systems, toolchain internals, and compiler development.
 
 ## Education / Academic Background
 
