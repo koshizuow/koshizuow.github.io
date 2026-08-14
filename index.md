@@ -75,9 +75,10 @@ I enjoy solving low-level system challenges and improving platform delivery thro
 
 ---
 
-### Software Engineer Intern — ADLINK Technology
+### **Software Engineer Intern — ADLINK Technology**
 *2016*
-- Investigated RDMA and PCIe networking issues
+- Investigated RDMA and PCIe networking issues on ADLINK x86 hardware
+- Built a functional RDMA remote swap prototype on ADLINK hardware, providing groundwork for subsequent Master's thesis research
 
 ## Projects
 
