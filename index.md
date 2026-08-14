@@ -33,7 +33,7 @@ Outside of work, I have a genuine interest in hardware development and audio pro
 
 ## Professional Experience
 
-### **Software Engineer II — Canonical**
+### **Software Engineer II — Canonical (Silicon Partner Engineering)**
 *2025 – Present*
 
 - Partner engineering for silicon and platform enablement on Ubuntu
@@ -82,7 +82,7 @@ Outside of work, I have a genuine interest in hardware development and audio pro
 
 ## Projects
 
-### Open Condenser Microphone — Open Hardware (2025)
+### Open Condenser Microphone — Open Hardware (2026)
 - Code-driven true condenser microphone: PCB layout, schematic, BOM, and CPL fully generated from Python scripts
 - Dickson charge pump (68 V HV rail), transformer-coupled balanced XLR output, OPA1641 low-noise op-amp stage
 - SPICE simulation suite (ngspice) for HV startup, noise spectrum, and AC frequency response
