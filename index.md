@@ -39,7 +39,7 @@ I enjoy solving low-level system challenges and improving platform delivery thro
 ## Professional Experience
 
 ### **Software Engineer II — Canonical**
-*2025 ~ Present*
+*2025 – Present*
 
 - Partner engineering for silicon and platform enablement on Ubuntu
 - CI integration and build pipeline support for Ubuntu distributions
@@ -56,7 +56,7 @@ I enjoy solving low-level system challenges and improving platform delivery thro
 ---
 
 ### **Software Engineer — Qualcomm (Customer Engineering)**
-*2019 ~ 2024 (6 years)*
+*2019 – 2024*
 
 - BSP build integration and enabling peripherals (I2C, SPI, UART, PCIe, etc.)
 - Worked on early bring-up stage and platform integration
@@ -69,7 +69,7 @@ I enjoy solving low-level system challenges and improving platform delivery thro
 ---
 
 ### **Software Developer — WASAI Technology**
-*2018 (Jan ~ Dec)*
+*2018*
 
 - Collaborated with FPGA hardware team to accelerate genome alignment
 - Ported and integrated BWA-MEM algorithm to FPGA-based system
@@ -79,7 +79,7 @@ I enjoy solving low-level system challenges and improving platform delivery thro
 ---
 
 ### Software Engineer Intern — ADLINK Technology
-*2016 (Aug ~ Dec)*
+*2016*
 - Investigated RDMA and PCIe networking issues
 
 ## Projects
