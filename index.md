@@ -18,7 +18,7 @@ Somewhere along the way, the questions I found most compelling started looking m
 
 That path from philosophy to embedded systems engineering is not one I planned. It came from following what was interesting at each step.
 
-Outside of work, I have a genuine interest in hardware development and audio production, with practical involvement in both. My open-source condenser microphone design came from a real production need; the PCB has been fabricated and is actively used in Vtuber productions.
+Outside of work, I have a genuine interest in hardware development and audio production, with practical involvement in both. My open-source condenser microphone design came from a real production need and has been built and put to use by Vtubers and small recording studios.
 
 ## Education / Academic Background
 
