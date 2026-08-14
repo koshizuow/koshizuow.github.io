@@ -45,6 +45,8 @@ I enjoy solving low-level system challenges and improving platform delivery thro
 - CI integration and build pipeline support for Ubuntu distributions
 - Boot asset and U-Boot build issue troubleshooting
 - Platform integration and delivery workflow improvements
+- RISC-V platform enablement on Ubuntu, including toolchain integration for vendor-specific instruction set extensions
+- Collaborated with partners to identify, build, and validate Ubuntu packages requiring vendor RISC-V instruction extensions, verified on vendor QEMU environments
 
 **Public contribution:**
 - **MediaTek Genio Flash Tool — Snap Packaging**
