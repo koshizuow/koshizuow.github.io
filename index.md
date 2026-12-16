@@ -18,7 +18,7 @@ Somewhere along the way, the questions I found most compelling started looking m
 
 That path from philosophy to embedded systems engineering is not one I planned. It came from following what was interesting at each step.
 
-Outside of work, I have a genuine interest in hardware development and audio production, with practical involvement in both. My open-source condenser microphone design came from a real production need and has been built and put to use by Vtubers and small recording studios.
+Outside of work, I have a genuine interest in hardware development and audio production, with practical involvement in both. My open-source condenser microphone design came from a real production need and has been built and put to use for live-stream audio and in small recording studios.
 
 ## Education / Academic Background
 
@@ -43,11 +43,8 @@ Outside of work, I have a genuine interest in hardware development and audio pro
 - CI integration and build pipeline support for Ubuntu distributions
 
 **Public contributions:**
-- **ALSA UCM configuration (upstream)** — MediaTek MT8391 EVK: set the DisplayPort audio muxes in the use-case verb
-  ([alsa-ucm-conf commit](https://github.com/alsa-project/alsa-ucm-conf/commit/c8f4abac4aa886b2a4e26209eea2712e29d9b4fe))
-- **MediaTek Genio Flash Tool — Snap Packaging**
-  - Built and maintained Snap packaging for the flash tool
-  - Improved tool availability and deployment on Ubuntu
+- Snap packaging for the MediaTek Genio flash tool
+- [alsa-ucm-conf](https://github.com/alsa-project/alsa-ucm-conf/commit/c8f4abac4aa886b2a4e26209eea2712e29d9b4fe): DisplayPort audio for the MediaTek MT8391 EVK
 
 ---
 
@@ -102,11 +99,6 @@ Outside of work, I have a genuine interest in hardware development and audio pro
 - Linux via PipeWire virtual devices, Windows via WASAPI with per-process loopback; Tauri 2 desktop app
 - [GitHub: koshizuow/stream-mic](https://github.com/koshizuow/stream-mic)
 
-### Home Recording Studio — Design and Build (2026–)
-- Control room and vocal booth planned from room acoustics: room-mode analysis (Bonello criterion, modal-sum simulation) and early-reflection modeling to choose the partition position and the listening and microphone positions
-- Wall assemblies chosen with a transfer-matrix sound insulation model, checked against published laboratory measurements: independent double-stud walls with no boards inside the cavity, avoiding the low-frequency loss of triple-leaf walls
-- Under construction; acoustic measurements and photos to follow
-
 ### Authorized Chinese Translation — C Compiler Book (2019)
 - Non-official Chinese translation of Rui Ueyama’s book [《低レイヤを知りたい人のためのCコンパイラ作成入門》](https://www.sigbus.info/compilerbook)
 - Translation authorized by the author
@@ -117,5 +109,11 @@ Outside of work, I have a genuine interest in hardware development and audio pro
 
 ## Other Experience
 
-- Studio recording, live PA/sound reinforcement, and music event production
-- Independent music artist management and Vtuber production support
+- Independent music (2021 – present)
+  - Manager for an independent singer
+  - Production assistant on song releases: studio booking, coordinating recording, mixing and mastering engineers, distribution and payments
+  - Organized live music events
+  - Taipei Fringe Festival production staff: planning, registration, site surveys and venue booking, sound equipment
+- Home studio recording and mixing; live PA for small events
+- Designing and building a small recording studio with a control room and vocal booth (2026–): room acoustics and wall assemblies chosen from modal and sound-insulation models, checked against published lab measurements; measurements and photos to follow
+- Live-streaming production for an online performer: avatar tracking, audio, and streaming setup
