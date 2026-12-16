@@ -35,14 +35,16 @@ Outside of work, I have a genuine interest in hardware development and audio pro
 ### **Software Engineer II — Canonical (Silicon Partner Engineering)**
 *2025 – Present*
 
-- Partner engineering for silicon and platform enablement on Ubuntu
-- CI integration and build pipeline support for Ubuntu distributions
-- Boot asset and U-Boot build issue troubleshooting
+- Partner engineering for silicon and platform enablement on Ubuntu, focused on IoT platforms and new RISC-V platforms
+- Ported a partner's NPU software stack from Yocto to Ubuntu, including proprietary binary integration and functional validation
 - RISC-V platform enablement on Ubuntu, including toolchain integration for vendor-specific instruction set extensions
 - Collaborated with partners to identify, build, and validate Ubuntu packages requiring vendor RISC-V instruction extensions, verified on vendor QEMU environments
-- Ported customer NPU software stack from Yocto to Ubuntu, including proprietary binary integration and functional validation
+- Boot asset and U-Boot build issue troubleshooting
+- CI integration and build pipeline support for Ubuntu distributions
 
-**Public contribution:**
+**Public contributions:**
+- **ALSA UCM configuration (upstream)** — MediaTek MT8391 EVK: set the DisplayPort audio muxes in the use-case verb
+  ([alsa-ucm-conf commit](https://github.com/alsa-project/alsa-ucm-conf/commit/c8f4abac4aa886b2a4e26209eea2712e29d9b4fe))
 - **MediaTek Genio Flash Tool — Snap Packaging**
   - Built and maintained Snap packaging for the flash tool
   - Improved tool availability and deployment on Ubuntu
@@ -88,13 +90,30 @@ Outside of work, I have a genuine interest in hardware development and audio pro
 - CI pipeline with DRC/ERC checks and schematic↔PCB net consistency verification
 - [GitHub: koshizuow/open-condenser-mic](https://github.com/koshizuow/open-condenser-mic)
 
+### Yorishiro — Real-Time GPU Face Tracking for Linux (2026)
+- Desktop app with its own face and hand tracker: MediaPipe FaceMesh landmarks fitted to 52 ARKit blendshapes, plus an eye model trained on synthetic data
+- Tracking core in Rust, running on any Vulkan GPU (ncnn) or on the CPU (ONNX Runtime); GPU first to keep CPU load low next to streaming and games
+- Output to OBS as a PipeWire video stream with alpha, or a v4l2loopback virtual camera
+- [GitHub: koshizuow/yorishiro](https://github.com/koshizuow/yorishiro)
+
+### stream-mic — Low-Latency Voice Processing as a Virtual Microphone (2026)
+- Real-time DSP chain in Rust on 128-sample blocks at 48 kHz: DeepFilterNet3 denoise, EQ, de-esser, gate, compressor, reverb, true-peak limiter; about 7.5 ms end to end with denoise off
+- Measurement-based auto setup: sets gate, compression and loudness (-18 LUFS) from a short recording of the room and the voice
+- Linux via PipeWire virtual devices, Windows via WASAPI with per-process loopback; Tauri 2 desktop app
+- [GitHub: koshizuow/stream-mic](https://github.com/koshizuow/stream-mic)
+
+### Home Recording Studio — Design and Build (2026–)
+- Control room and vocal booth planned from room acoustics: room-mode analysis (Bonello criterion, modal-sum simulation) and early-reflection modeling to choose the partition position and the listening and microphone positions
+- Wall assemblies chosen with a transfer-matrix sound insulation model, checked against published laboratory measurements: independent double-stud walls with no boards inside the cavity, avoiding the low-frequency loss of triple-leaf walls
+- Under construction; acoustic measurements and photos to follow
+
 ### Authorized Chinese Translation — C Compiler Book (2019)
 - Non-official Chinese translation of Rui Ueyama’s book [《低レイヤを知りたい人のためのCコンパイラ作成入門》](https://www.sigbus.info/compilerbook)
 - Translation authorized by the author
 - [Publicly available online](https://koshizuow.gitbook.io/compilerbook/)
 
-### HangOut — Hackathon Taiwan 2015
-- Won Best Popularity Award; location-based presentation sharing platform (Python/Tornado)
+### Earlier
+- HangOut — Hackathon Taiwan 2015, Best Popularity Award (location-based presentation sharing, Python/Tornado)
 
 ## Other Experience
 
